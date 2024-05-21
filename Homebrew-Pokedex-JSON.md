@@ -311,6 +311,7 @@ Any custom moves or custom reworks of moves should be listed here.
 
 ## Example
 ```json
+[
 {
   "name": "Struggle",
   "type": "Normal",
@@ -323,10 +324,7 @@ Any custom moves or custom reworks of moves should be listed here.
   "contestType": null,
   "contestEffect": null,
   "critsOn": null
-}
-```
-
-```json
+},
 {
   "name": "Charm",
   "type": "Fairy",
@@ -340,6 +338,7 @@ Any custom moves or custom reworks of moves should be listed here.
   "contestEffect": "Excitement",
   "critsOn": null
 }
+]
 ```
 
 ## Fields
