@@ -305,3 +305,52 @@ The information that is common between Pokemon of the same species.
 * `evolutionAtLevel` (Integer) - If the Pokemon evolves by level, this is the maximum level it must be for this stage. Used for Evolution Level Filter. Defaults to 100.
 
 Note: Either `evolutionsRemainingGenderless` or both `evolutionsRemainingMale` and `evolutionsRemainingFemale` must be provided.
+
+# Homebrew Move Entries
+Any custom moves or custom reworks of moves should be listed here.
+
+## Example
+```json
+{
+  "name": "Struggle",
+  "type": "Normal",
+  "frequency": "At-Will",
+  "accuracyCheck": 4,
+  "damageBase": 4,
+  "damageClass": "Physical",
+  "range": "Melee, 1 Target",
+  "effects": null,
+  "contestType": null,
+  "contestEffect": null,
+  "critsOn": null
+}
+```
+
+```json
+{
+  "name": "Charm",
+  "type": "Fairy",
+  "frequency": "EOT",
+  "accuracyCheck": 2,
+  "damageBase": null,
+  "damageClass": "Status",
+  "range": "6, 1 Target, Social",
+  "effects": "Lower the target's Attack by -2 CS.",
+  "contestType": "Cute",
+  "contestEffect": "Excitement",
+  "critsOn": null
+}
+```
+
+## Fields
+* `name` (String) **Required**
+* `type` (String) **Required**
+* `frequency` (String) **Required**
+* `accuracyCheck` (Integer)
+* `damageBase` (Integer)
+* `damageClass` (String)
+* `range` (String)
+* `effects` (String)
+* `contestType` (String)
+* `contestEffect` (String)
+* `critsOn` (String)
