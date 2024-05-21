@@ -17,8 +17,8 @@ The information that is common between Pokemon of the same species.
     "nationalDexNumber": "001",
     "regionOfOrigin": "Kanto",
     "entryText": "Bulbasaur can be seen napping in bright sunlight. There is a seed on its back. By soaking up the sun's rays, the seed grows progressively larger.",
-    "imageFileUrl": "001.png",
-    "cryFileUrl": "001.ogg",
+    "imageFileUrl": "https://...",
+    "cryFileUrl": "https://...",
     "baseStats": {
       "spdef": 7,
       "spatk": 7,
